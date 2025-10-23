@@ -1,6 +1,6 @@
 {
-  "name": "Test App for addon-dnc",
+  "name": "Test App for dnc",
   "addons": [
-    "addon-dnc"
+    "dnc"
   ]
 }
